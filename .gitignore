@@ -12,3 +12,6 @@ build/
 # Local environment
 local.properties
 *.env
+
+# Local notes & reviews
+code-review.md
